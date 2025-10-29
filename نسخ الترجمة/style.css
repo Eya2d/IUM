@@ -1,0 +1,272 @@
+body::after {
+    position: fixed;
+    z-index: 2;
+    content: '';
+    display: none;
+    left: 0;
+    bottom: 0;
+    height: 11px;
+    width: 100%;
+    box-shadow: 0px -6px 6px #156989;
+    background: #156989;
+}
+#changing-background {
+    position: fixed;
+    content: '';
+    background-image: url(image/download.webp);
+    background-size: contain;
+    transition: background-image 1s ease-in-out;
+    top: 0;
+    right: 0;
+    height: 172px;
+    width: 100%;
+    opacity: .5;
+    box-shadow: 0px -20px 109px #156989 inset, 0px -20px 13px #156989 inset, 0px 0px 1px #000 inset;
+}
+::-webkit-scrollbar-thumb {
+  background: transparent;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+img {
+    display: flex;
+    user-select: none;
+    -webkit-user-drag: none;
+}
+svg {
+    height: 24px;
+}
+.reload {
+    position: fixed;
+    z-index: 10;
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: left;
+    width: 100%;
+    height: 3px;
+    background: #d4d4d45d;
+    box-shadow: 0px 1px 0px #cccccc7a;
+}
+.reload span {
+    width: 30%;
+    height: 100%;
+    display: flex;
+    background: #28ccff;
+}
+.logo {
+    transition: 0.3s;
+    display: flex;
+    align-items: center;
+    margin-top: 0;
+    color: white;
+    z-index: 1;
+    position: relative;
+}
+.scroll-body .logo {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: #156989d4;
+    box-shadow: 10px 0px 0px #156989d4, -10px 0px 0px #156989d4;
+    padding: 7px 0;
+}
+.logo img {
+    height: 30px;
+    margin-left: 8px;
+    top: 1px;
+    position: relative;
+}
+.logo .ripple {
+    background-color: rgba(255, 255, 255, 0.205);
+}
+.logo a {
+    position: absolute;
+    transition: 0.2s;
+    cursor: pointer;
+    border-radius: 25px;
+    left: 0;
+    width: 30px;
+    height: 30px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.logo a:hover {
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.158);
+    background-color: rgba(255, 255, 255, 0.158);
+}
+.logo a:active {
+    background-color: rgba(255, 255, 255, 0.322);
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.322);
+}
+.item {
+    background: #fff;
+    border-radius: 0px;
+    box-shadow: 0 0 4px #4b5869bf;
+    margin-bottom: 10px;
+    padding: 8px;
+    max-height: 300px;
+    overflow: hidden;
+    overflow: auto;
+    scrollbar-width: none;
+}
+.item hr {
+    border: none;
+    height: 1px;
+    background: #5d6e7d1f;
+}
+body .item button:hover {
+    background: #5664831c;
+}
+.sde2 {
+    color: white;
+    text-shadow: 0px 1px 3px #4d5a6d;
+}
+.Wave-cloud {
+position: relative;
+overflow: hidden;
+}
+svg {
+    display: flex;
+}
+.ripple {
+  position: absolute; border-radius: 50%;
+  background: rgba(122, 122, 122, 0.116);
+  pointer-events: none;
+  transform: scale(0);
+  opacity: 1;
+  transition: transform 0.4s ease-out;
+}
+.ripple.expand {
+  transform: scale(4);
+}
+.ripple.fade-out {
+  opacity: 0;
+  transition: opacity 0.3s ease-out;
+}
+.item-header {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    position: sticky;
+    z-index: 10;
+    top: 0;
+    background: white;
+    box-shadow: 0px -8px 0px #fff, 0px 7px 7px #fff;
+}
+.item-header button {
+    transition: 0.2s;
+    width: 37px;
+    height: 27px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 25px;
+}
+body .new-txt button:hover {
+    background: white;
+}
+.item-header svg {
+        height: 25px;
+        width: 25px;
+}
+.text {
+    margin: 5px 0;
+    background: #f5f5f5;
+    border-radius: 6px;
+    padding: 6px 11px;
+    line-height: 1.5;
+    font-size: 14px;
+    text-align: right;
+}
+.meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #555;
+    position: sticky;
+    bottom: 0;
+    z-index: 10;
+    background: white;
+    box-shadow: 0px 10px 0px #fff, 0px -7px 7px #fff;
+    font-size: 14px;
+    padding: 0 5px;
+    padding-top: 1px;
+}
+
+#logo123 {
+    position: fixed;
+    z-index: 100000;
+    bottom: -36px;
+    width: 100%;
+    text-align: center;
+    opacity: .5;
+    color: #ccc;
+    padding: 10px 0;
+    text-shadow: 0px -36px 0px;
+}
+.new-txt {
+    background: rgb(232, 240, 254);
+}
+.new-txt .text {
+    background-color: white;
+}
+.new-txt .item-header {
+    background: rgb(232, 240, 254);
+    box-shadow: 0px -8px 0px rgb(232, 240, 254), 0px 7px 7px rgb(232, 240, 254);
+}
+.new-txt .meta {
+    background: rgb(232, 240, 254);
+    box-shadow: 0px 10px 0px rgb(232, 240, 254), 0px -7px 7px rgb(232, 240, 254);
+}
+
+.zo {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.zo::before {
+    position: absolute;
+    content: '';
+    z-index: -1;
+    padding: 10px;
+    border-radius: 50px;
+    background-color: #3c40490c;
+}
+
+#list {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    min-height: 316px;
+}
+
+.szxx {
+    position: absolute;
+    right: 0;
+    display: flex;
+    align-items: center;
+    direction: ltr;
+    width: 60%;
+}
+.EY001 svg {
+    height: 22px;
+    width: 22px;
+}
+.copy-name {
+    height: 27px;
+    display: flex;
+    align-items: center;
+    padding: 0 5px;
+    flex: 1 1;
+    justify-content: right;
+}

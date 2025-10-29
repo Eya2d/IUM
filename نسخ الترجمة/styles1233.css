@@ -1,0 +1,60 @@
+body .copy-all-btn {
+  position: absolute;
+  transition: 0.2s;
+  right: 10px;
+  top: 7px;
+  border: none;
+  cursor: pointer;
+  z-index: 10;
+  padding: 3px 3px;
+  margin-right: 10px;
+  border-radius: 25px;
+  background: #fff;
+  box-shadow: 0 0 0 3px #5b707f1c;
+}
+body .copy-all-btn:hover {
+  background-color: #def1ff;
+  box-shadow: 0 0 0 3px #def1ff;
+}
+body .copy-all-btn:active {
+  background-color: #cfe2f0;
+  box-shadow: 0 0 0 3px #cfe2f0;
+}
+body .copy-all-btn svg {
+  display: flex;
+}
+body .toggle-panel-btn {
+  opacity: .8;
+  margin: 0 10px;
+}
+body .toggle-panel-btn {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+body .toggle-panel-btn::after {
+  transition: 0.2s;
+  position: absolute;
+  content: '';
+  border-radius: 30px;
+  width: 36px;
+  height: 36px;
+  background: linear-gradient(45deg, rgb(237, 111, 233), rgb(146, 234, 253));
+}
+body .toggle-panel-btn:hover:after {
+  width: 45px;
+  height: 45px;
+}
+body .toggle-panel-btn:active:after {
+  width: 40px;
+  height: 40px;
+}
+body .toggle-panel-btn svg {
+  position: relative;
+  z-index: 4;
+  stroke: white;
+  fill: white;
+  color: white;
+}

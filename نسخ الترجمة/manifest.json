@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "IUM لإستخراج النص",
+  "version": "1.0.0",
+  "description": "نسخ ترجمات فيديوهات يوتيوب مع سجل منسوخات.",
+  "permissions": ["storage", "activeTab", "scripting", "clipboardWrite"],
+  "host_permissions": ["https://www.youtube.com/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "image/logo1.png",
+      "32": "image/logo1.png",
+      "48": "image/logo1.png",
+      "128": "image/logo1.png"
+    }
+  },
+  "icons": {
+    "16": "image/logo1.png",
+    "32": "image/logo1.png",
+    "48": "image/logo1.png",
+    "128": "image/logo1.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["content.js"],
+      "css": ["styles1233.css"]
+    }
+  ]
+}
